@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Alghadir Transit 🚛
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-14+-black)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5+-blue)](https://typescriptlang.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
-First, run the development server:
+A modern corporate website for **Alghadir Transit** — a cargo and transportation company. Built with Next.js App Router, featuring dynamic content management, multi-language support, and an admin panel.
+
+## Features
+
+- **Dynamic Content** — Manageable content sections (About, Services, Fleet, FAQ)
+- **Admin Panel** — Secure dashboard for content & contact management
+- **Contact System** — Email notification for inquiries
+- **Responsive Design** — Fully mobile-optimized interface
+- **SEO Optimized** — Meta tags, sitemap, and structured data
+
+## Quick Start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # Development
+npm run build    # Production build
+npm start        # Production server
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+├── app/              # Next.js App Router (pages & API)
+├── components/       # Reusable UI components
+├── lib/              # Services, utilities, validations
+├── data/             # Static content data
+├── hooks/            # Custom React hooks
+├── types/            # TypeScript type definitions
+└── public/           # Static assets & images
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## Environment Variables
 
-## Learn More
+```
+CONTACT_EMAIL=your@email.com
+SMTP_HOST=...
+SMTP_PORT=...
+SMTP_USER=...
+SMTP_PASS=...
+```
 
-To learn more about Next.js, take a look at the following resources:
+## License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+MIT License — see [LICENSE](LICENSE)
